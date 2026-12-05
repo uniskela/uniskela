@@ -111,7 +111,7 @@ Refreshed daily from my public repositories.
 <!-- RECENT:START -->
 | Repository | Description | Last push |
 | --- | --- | --- |
-| [**adhd-hub**](https://github.com/uniskela/adhd-hub) | Self-hosted source of truth for half-finished plans, migrations, and setups for coding agents. | 2026‑12‑04 |
+| [**adhd-hub**](https://github.com/uniskela/adhd-hub) | Self-hosted source of truth for half-finished plans, migrations, and setups for coding agents. | 2026‑12‑05 |
 | [**baikal-vdirsyncer**](https://github.com/uniskela/baikal-vdirsyncer) | — | 2026‑12‑04 |
 | [**stack-manager**](https://github.com/uniskela/stack-manager) | Git-native workspace for managing self-hosted Docker Compose stacks, with safe editing, selective deployments and runtime awareness. | 2026‑12‑02 |
 | [**UniHomelabDash**](https://github.com/uniskela/UniHomelabDash) | A self-hosted mobile-first homelab dashboard PWA for manual services, health checks, and future control-plane integrations. | 2026‑11‑29 |
@@ -121,7 +121,7 @@ Refreshed daily from my public repositories.
 ## 📊 GitHub stats
 
 <!-- STATS:START -->
-**9** public projects · **57** ⭐ stars · Languages: `Python` ×4 · `TypeScript` ×4 · `JavaScript` ×1
+**9** public projects · **58** ⭐ stars · Languages: `Python` ×4 · `TypeScript` ×4 · `JavaScript` ×1
 <!-- STATS:END -->
 
 Counts cover public, non-archived projects, including my maintained TS6 Manager fork. Updated daily.
