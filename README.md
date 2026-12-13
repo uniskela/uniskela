@@ -111,17 +111,17 @@ Refreshed daily from my public repositories.
 <!-- RECENT:START -->
 | Repository | Description | Last push |
 | --- | --- | --- |
-| [**UniHomelabDash**](https://github.com/uniskela/UniHomelabDash) | A self-hosted mobile-first homelab dashboard PWA for manual services, health checks, and future control-plane integrations. | 2026‑12‑11 |
-| [**adhd-hub**](https://github.com/uniskela/adhd-hub) | Self-hosted source of truth for half-finished plans, migrations, and setups for coding agents. | 2026‑12‑11 |
-| [**adhd-hub-cursorskill**](https://github.com/uniskela/adhd-hub-cursorskill) | The Cursor Skill plugin for ADHD-Hub | 2026‑12‑07 |
-| [**stack-manager**](https://github.com/uniskela/stack-manager) | Git-native workspace for managing self-hosted Docker Compose stacks, with safe editing, selective deployments and runtime awareness. | 2026‑12‑06 |
-| [**baikal-vdirsyncer**](https://github.com/uniskela/baikal-vdirsyncer) | — | 2026‑12‑06 |
+| [**stack-manager**](https://github.com/uniskela/stack-manager) | Git-native workspace for managing self-hosted Docker Compose stacks, with safe editing, selective deployments and runtime awareness. | 2026‑12‑13 |
+| [**codex-lb-rates**](https://github.com/uniskela/codex-lb-rates) | Codex-LB Rates — Home Assistant sensors for Codex-LB pools and ChatGPT/CLI 5-hour & weekly quotas | 2026‑12‑13 |
+| [**codex-custom-assist**](https://github.com/uniskela/codex-custom-assist) | Codex Custom Assist — Home Assistant OpenAI-compatible conversation agent (Codex-LB and other Chat Completions backends) | 2026‑12‑13 |
+| [**adhd-hub**](https://github.com/uniskela/adhd-hub) | Self-hosted source of truth for half-finished plans, migrations, and setups for coding agents. | 2026‑12‑13 |
+| [**UniHomelabDash**](https://github.com/uniskela/UniHomelabDash) | A self-hosted mobile-first homelab dashboard PWA for manual services, health checks, and future control-plane integrations. | 2026‑12‑12 |
 <!-- RECENT:END -->
 
 ## 📊 GitHub stats
 
 <!-- STATS:START -->
-**9** public projects · **59** ⭐ stars · Languages: `Python` ×4 · `TypeScript` ×4 · `JavaScript` ×1
+**9** public projects · **60** ⭐ stars · Languages: `Python` ×4 · `TypeScript` ×4 · `JavaScript` ×1
 <!-- STATS:END -->
 
 Counts cover public, non-archived projects, including my maintained TS6 Manager fork. Updated daily.
